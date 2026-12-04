@@ -39,6 +39,11 @@ flowchart LR
 - **Telephony:** FusionPBX, SIP, WebRTC (JsSIP)
 - **Mobile:** Installable web app with push notifications
 
+## Other work
+
+- [SpringCX Lite](https://github.com/voipspring/springcx-lite): on-premise CRM with call pop-ups and ticketing for Issabel
+- [Telephony and CX projects](https://github.com/voipspring/telephony-cx-projects): cloud PBX, IVR and unified communications deployments
+
 ## About the source code
 
 SpringCX is a proprietary product, so its source code is private. I'm happy to give accelerator and investor reviewers a live demo or a guided code walkthrough on request.
