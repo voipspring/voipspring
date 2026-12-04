@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Olushola 👋
 
-<!--
-**voipspring/voipspring** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm the MD/CEO of Dayspring Consult Limited, building cloud telephony and customer experience software in Nigeria.
 
-Here are some ideas to get you started:
+## What I'm building: SpringCX
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**SpringCX** is a multi-tenant, omnichannel cloud contact center for African businesses. Voice, email, web chat, SMS and social messaging come together in one agent workspace.
+
+🔗 **Product:** [springcx.com.ng](https://springcx.com.ng)
+
+### What it does
+
+| Area | Capability |
+|---|---|
+| Unified inbox | Customer conversations across channels, transfers and canned responses |
+| Voice | Browser softphone, inbound routing, queues, call records and recordings |
+| Messaging | Email-to-ticket, web chat, SMS, WhatsApp, Facebook, Instagram and X |
+| Service management | Ticketing, auto-assignment, SLAs and automations |
+| Customer context | Contacts with caller recognition, knowledge base |
+| Reporting | Dashboards, queue monitoring and call reports |
+| AI (Enterprise plan) | Ticket routing, insights and call transcription |
+| Billing | Per-seat subscriptions and usage wallet in Naira |
+
+### Architecture at a glance
+
+```mermaid
+flowchart LR
+  C[Web app, PWA and chat widget] --> B[Backend: auth, database, serverless functions]
+  C <-->|WebRTC voice| P[FusionPBX and SIP trunks]
+  B <--> P
+  B <--> M[Email, SMS and social channels]
+  B <--> Y[Payments]
+```
+
+### Tech stack
+
+- **Front end:** React, TypeScript, Vite, Tailwind CSS
+- **Backend:** Supabase (PostgreSQL with row-level security, Auth, Storage, Deno Edge Functions)
+- **Telephony:** FusionPBX, SIP, WebRTC (JsSIP)
+- **Mobile:** Installable web app with push notifications
+
+## About the source code
+
+SpringCX is a proprietary product, so its source code is private. I'm happy to give accelerator and investor reviewers a live demo or a guided code walkthrough on request.
+
+## Contact
+
+📧 olusola@dayspring.ng
