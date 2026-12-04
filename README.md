@@ -1,4 +1,4 @@
-# Hi, I'm Olushola 👋
+# Hi, I'm Olusola 👋
 
 I'm the MD/CEO of Dayspring Consult Limited, building cloud telephony and customer experience software in Nigeria.
 
